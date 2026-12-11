@@ -1,4 +1,5 @@
 <?php
+date_default_timezone_set('Asia/Kolkata');
 // Database configuration
 $host = 'localhost';
 $username = 'root';  // Default XAMPP username
@@ -15,7 +16,7 @@ if ($conn->connect_error) {
 
 // Set charset
 $conn->set_charset("utf8");
-
+$conn->query("SET time_zone = '+05:30'");
 // Start session if not already started
 if (session_status() == PHP_SESSION_NONE) {
     session_start();
